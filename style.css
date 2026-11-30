@@ -165,4 +165,5 @@ button.small {
   text-transform: none;
 }
 button.secondary { background: transparent; color: var(--green); border: 2px solid var(--green); margin-bottom: 12px; }
+#export { margin-top: 24px; margin-bottom: 0; }
 button.danger { background: transparent; color: var(--error); border: 2px solid var(--error); margin-top: 40px; font-size: 1.1rem; }
