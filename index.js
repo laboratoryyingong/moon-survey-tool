@@ -29,7 +29,6 @@ async function init() {
   const surveyUrl = new URL(`survey.html?s=${id}`, location.href).href;
   document.title = session.title;
   titleEl.textContent = session.title;
-  document.getElementById("url").textContent = surveyUrl;
   document.getElementById("results-link").href = `results.html?s=${id}`;
   new QRCode(document.getElementById("qr"), { text: surveyUrl, width: 440, height: 440 });
   document.getElementById("qr-view").hidden = false;

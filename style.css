@@ -111,7 +111,6 @@ button:disabled { opacity: 0.6; cursor: default; }
   border-radius: 6px;
 }
 #qr img, #qr canvas { display: block; max-width: 100%; height: auto; }
-#url { word-break: break-all; color: var(--on-navy-muted); }
 
 .results-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; margin-bottom: 16px; }
 .count { font: 400 1.6rem/1 var(--display); letter-spacing: 0.1em; text-transform: uppercase; color: var(--on-navy-muted); }
