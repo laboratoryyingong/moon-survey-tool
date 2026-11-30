@@ -112,6 +112,20 @@ button:disabled { opacity: 0.6; cursor: default; }
 }
 #qr img, #qr canvas { display: block; max-width: 100%; height: auto; }
 
+.actions { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; margin-top: 24px; }
+.btn {
+  padding: 14px 28px;
+  border: 2px solid var(--green);
+  border-radius: 6px;
+  background: var(--green);
+  color: var(--navy);
+  font: 400 1.5rem/1 var(--display);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+.btn.outline { background: transparent; color: var(--green); }
+
 .results-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; margin-bottom: 16px; }
 .count { font: 400 1.6rem/1 var(--display); letter-spacing: 0.1em; text-transform: uppercase; color: var(--on-navy-muted); }
 .count strong { font-weight: 400; font-size: 4rem; color: var(--green); font-variant-numeric: tabular-nums; }
