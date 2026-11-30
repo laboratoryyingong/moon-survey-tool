@@ -153,7 +153,21 @@ button:disabled { opacity: 0.6; cursor: default; }
 .admin input:focus, .admin select:focus { outline: none; border-color: var(--green); }
 .admin label.check { display: flex; align-items: center; gap: 8px; margin: 0; font-weight: 400; }
 .admin label.check input { width: 18px; height: 18px; margin: 0; accent-color: var(--navy); }
-.links { margin: 0 0 12px; }
+.links { display: flex; gap: 8px; margin: 0 0 16px; }
+.links a {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 8px;
+  line-height: 1.2;
+  border-radius: 6px;
+  background: var(--navy);
+  color: #fff;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+}
 .q-head { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
 .q-head strong { margin-right: auto; }
 button.small {
