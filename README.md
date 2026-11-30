@@ -29,7 +29,7 @@
 - 题型：Single choice（单选）、Multiple choice（多选）、Open text（开放题）。
 - 已经有人作答之后再改选项文字或删题，之前的回答会对不上；需要的话先点 **Clear this session's responses**。
 - 换口令：在 SQL Editor 里运行 `update public.admin_secret set passcode = '新口令';`
-- 增加 session：`insert into public.sessions (id, title) values ('8', 'Session 8');`
+- 增加 session：`insert into public.sessions (id, title) values ('21', 'Session 21');`
 
 ## 3. 本地试一下
 

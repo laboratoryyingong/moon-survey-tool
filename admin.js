@@ -173,7 +173,7 @@ function csvCell(value) {
 async function exportCsv() {
   $("export").disabled = true;
   try {
-    const sessions = await (await api("sessions?select=*&order=id.asc")).json();
+    const sessions = await loadSessions("*");
     const responses = await loadAllResponses();
     const lines = [["Session ID", "Session", "Response ID", "Submitted at (UTC)", "Question", "Type", "Answer"]];
     for (const s of sessions) {

@@ -28,8 +28,10 @@ async function api(path, options = {}) {
   return res;
 }
 
-async function loadSessions() {
-  return (await api("sessions?select=id,title&order=id.asc")).json();
+// id 是文本，数据库排序会得到 1, 10, 11, 2…，所以在这里按数字排
+async function loadSessions(select = "id,title") {
+  const rows = await (await api(`sessions?select=${select}`)).json();
+  return rows.sort((a, b) => a.id.localeCompare(b.id, undefined, { numeric: true }));
 }
 
 // 找不到时返回 undefined

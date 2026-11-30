@@ -17,7 +17,7 @@ create policy "anyone can read sessions" on public.sessions
   for select to anon using (true);
 
 insert into public.sessions (id, title)
-select n::text, 'Session ' || n from generate_series(1, 7) as n;
+select n::text, 'Session ' || n from generate_series(1, 20) as n;
 
 -- 编辑口令；没有任何 policy 和授权，前端读不到
 create table public.admin_secret (passcode text not null);
