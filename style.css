@@ -128,3 +128,41 @@ button:disabled { opacity: 0.6; cursor: default; }
 .answers { list-style: none; margin: 0; padding: 0; }
 .answers li { padding: 10px 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
 .answers li:first-child { border-top: 0; padding-top: 0; }
+
+/* session 列表（index.html 不带 ?s= 时） */
+.session-list { list-style: none; padding: 0; margin: 24px auto; max-width: 640px; text-align: left; }
+.session-list li { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; margin-bottom: 10px; font-size: 1.2rem; }
+.card a { color: var(--navy); }
+
+/* 编辑页 */
+[hidden] { display: none !important; }
+.ok { color: var(--green); min-height: 1.5em; margin: 8px 0; }
+.admin label { display: block; font-weight: 700; margin-bottom: 12px; }
+.admin input[type="text"], .admin input[type="password"], .admin select, .admin textarea {
+  display: block;
+  width: 100%;
+  margin-top: 4px;
+  padding: 10px 12px;
+  border: 2px solid var(--line);
+  border-radius: 6px;
+  background: #fff;
+  color: var(--text);
+  font: inherit;
+  font-weight: 400;
+}
+.admin input:focus, .admin select:focus { outline: none; border-color: var(--green); }
+.admin label.check { display: flex; align-items: center; gap: 8px; margin: 0; font-weight: 400; }
+.admin label.check input { width: 18px; height: 18px; margin: 0; accent-color: var(--navy); }
+.links { margin: 0 0 12px; }
+.q-head { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
+.q-head strong { margin-right: auto; }
+button.small {
+  width: auto;
+  padding: 6px 12px;
+  background: var(--track);
+  font: inherit;
+  letter-spacing: 0;
+  text-transform: none;
+}
+button.secondary { background: transparent; color: var(--green); border: 2px solid var(--green); margin-bottom: 12px; }
+button.danger { background: transparent; color: var(--error); border: 2px solid var(--error); margin-top: 40px; font-size: 1.1rem; }

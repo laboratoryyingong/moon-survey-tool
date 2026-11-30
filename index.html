@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Scan to join</title>
+  <title>Workshop Sessions</title>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -11,19 +11,24 @@
   <header class="brand"><img src="logo-white.svg" alt="Thomas Foods International"></header>
   <main class="qr-page">
     <h1 id="title"></h1>
-    <p class="lead">Scan with your phone to join</p>
-    <div id="qr"></div>
-    <p id="url"></p>
-    <p><a href="results.html">View live results →</a></p>
+    <p id="status" class="error" role="status"></p>
+
+    <div id="qr-view" hidden>
+      <p class="lead">Scan with your phone to join</p>
+      <div id="qr"></div>
+      <p id="url"></p>
+      <p><a id="results-link">View live results →</a> · <a href="index.html">All sessions</a></p>
+    </div>
+
+    <div id="list-view" hidden>
+      <ul id="session-list" class="session-list"></ul>
+      <p><a href="admin.html">Edit questions</a></p>
+    </div>
   </main>
 
   <script src="config.js"></script>
+  <script src="common.js"></script>
   <script src="qrcode.min.js"></script>
-  <script>
-    const surveyUrl = new URL("survey.html", location.href).href;
-    document.getElementById("title").textContent = window.SURVEY.title;
-    document.getElementById("url").textContent = surveyUrl;
-    new QRCode(document.getElementById("qr"), { text: surveyUrl, width: 440, height: 440 });
-  </script>
+  <script src="index.js"></script>
 </body>
 </html>

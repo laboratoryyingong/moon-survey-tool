@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Edit questions</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="brand narrow-brand"><img src="logo-white.svg" alt="Thomas Foods International"></header>
+  <main class="narrow admin">
+    <h1>Edit questions</h1>
+
+    <form id="login" class="card">
+      <label>Passcode <input id="passcode" type="password" autocomplete="current-password" required></label>
+      <button type="submit">Unlock</button>
+      <p id="login-msg" class="error" role="alert"></p>
+    </form>
+
+    <div id="editor" hidden>
+      <div class="card">
+        <label>Session <select id="session"></select></label>
+        <p class="links">
+          <a id="link-qr" target="_blank">QR page</a> ·
+          <a id="link-survey" target="_blank">Preview survey</a> ·
+          <a id="link-results" target="_blank">Results</a>
+        </p>
+        <label>Title <input id="s-title" type="text" maxlength="100"></label>
+        <label>Intro text <textarea id="s-desc" rows="2" maxlength="300"></textarea></label>
+      </div>
+
+      <div id="questions"></div>
+
+      <button id="add" type="button" class="secondary">+ Add question</button>
+      <button id="save" type="button">Save</button>
+      <p id="msg" class="error" role="status"></p>
+
+      <button id="clear" type="button" class="danger">Clear this session's responses</button>
+    </div>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="common.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>
