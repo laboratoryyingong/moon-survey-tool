@@ -1,0 +1,130 @@
+/* 配色和字体参照 thomasfoods.com：深蓝 + 绿色，Bebas Neue 标题 */
+:root {
+  --navy: #002746;
+  --green: #8dc63f;
+  --card: #ffffff;
+  --text: #002746;
+  --muted: #6c757d;
+  --on-navy-muted: #a9bccb;
+  --line: #dee2e6;
+  --track: #e9ecef;
+  --error: #ff8f8f;
+  --display: "Bebas Neue", "Arial Narrow", Impact, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--navy);
+  color: #fff;
+  font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.brand { padding: 20px 16px 0; margin: 0 auto; }
+.brand img { display: block; height: 36px; width: auto; }
+.stage .brand { padding: 28px 32px 0; }
+.stage .brand img { height: 52px; }
+
+main { margin: 0 auto; padding: 24px 16px 48px; }
+.narrow, .narrow-brand { max-width: 560px; }
+.wide { max-width: 1200px; }
+
+h1 {
+  font: 400 2.4rem/1 var(--display);
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  margin: 0 0 8px;
+}
+h2 { font-size: 1.1rem; line-height: 1.35; margin: 0 0 12px; }
+a { color: var(--green); }
+.lead { color: var(--on-navy-muted); margin: 0 0 20px; }
+.muted { color: var(--muted); }
+.error { color: var(--error); min-height: 1.5em; margin: 8px 0; }
+
+.card, fieldset {
+  background: var(--card);
+  color: var(--text);
+  border: 0;
+  border-radius: 6px;
+  padding: 16px;
+  margin: 0 0 16px;
+  min-width: 0;
+}
+
+/* 问卷页 */
+legend { font-weight: 700; padding: 0; margin-bottom: 8px; float: left; width: 100%; }
+.option {
+  clear: both;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  margin-top: 8px;
+  border: 2px solid var(--line);
+  border-radius: 6px;
+  cursor: pointer;
+}
+.option:has(input:checked) { border-color: var(--green); background: #f1f8e6; }
+.option input { width: 20px; height: 20px; margin: 0; accent-color: var(--navy); flex: none; }
+textarea {
+  clear: both;
+  display: block;
+  width: 100%;
+  padding: 12px;
+  border: 2px solid var(--line);
+  border-radius: 6px;
+  color: var(--text);
+  font: inherit;
+  resize: vertical;
+}
+textarea:focus { outline: none; border-color: var(--green); }
+button {
+  width: 100%;
+  padding: 14px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--green);
+  color: var(--navy);
+  font: 400 1.4rem/1 var(--display);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+button:disabled { opacity: 0.6; cursor: default; }
+.thanks { text-align: center; padding: 40px 16px; }
+.thanks h2 { font: 400 2rem/1 var(--display); letter-spacing: 0.03em; text-transform: uppercase; }
+
+/* 投屏页（二维码、结果） */
+.stage h1 { font-size: 4rem; }
+.qr-page { text-align: center; padding-top: 2vh; }
+.qr-page .lead {
+  font: 400 1.8rem/1.2 var(--display);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--green);
+}
+#qr {
+  display: inline-block;
+  padding: 20px;
+  background: #fff;
+  border-radius: 6px;
+}
+#qr img, #qr canvas { display: block; max-width: 100%; height: auto; }
+#url { word-break: break-all; color: var(--on-navy-muted); }
+
+.results-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; margin-bottom: 16px; }
+.count { font: 400 1.6rem/1 var(--display); letter-spacing: 0.1em; text-transform: uppercase; color: var(--on-navy-muted); }
+.count strong { font-weight: 400; font-size: 4rem; color: var(--green); font-variant-numeric: tabular-nums; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap: 16px; align-items: start; }
+.grid .card { margin: 0; padding: 20px; }
+.stage .card h2 { font-size: 1.3rem; }
+
+.bar-row { margin-bottom: 12px; }
+.bar-label { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 4px; font-variant-numeric: tabular-nums; }
+.bar { height: 14px; background: var(--track); border-radius: 3px; overflow: hidden; }
+.bar-fill { height: 100%; background: var(--green); border-radius: 3px; transition: width 0.4s; }
+
+.answers { list-style: none; margin: 0; padding: 0; }
+.answers li { padding: 10px 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+.answers li:first-child { border-top: 0; padding-top: 0; }

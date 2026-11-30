@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Survey</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="brand narrow-brand"><img src="logo-white.svg" alt="Thomas Foods International"></header>
+  <main class="narrow">
+    <h1 id="title"></h1>
+    <p id="description" class="lead"></p>
+
+    <form id="form">
+      <p id="error" class="error" role="alert"></p>
+      <button id="submit" type="submit">Submit</button>
+    </form>
+
+    <div id="thanks" class="card thanks" hidden>
+      <h2>Thank you!</h2>
+      <p class="muted">Your response has been submitted. Watch the big screen for live results.</p>
+    </div>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="common.js"></script>
+  <script src="survey.js"></script>
+</body>
+</html>
